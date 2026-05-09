@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joaquin Alfonso - Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-black: #1a1a1a;
+            --accent-color: #000000;
+            --text-gray: #333;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .resume-container {
+            background-color: white;
+            width: 850px;
+            min-height: 1100px;
+            display: grid;
+            grid-template-columns: 35% 65%;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Sidebar Styling */
+        .sidebar {
+            background-color: #ffffff;
+            padding: 40px 30px;
+            border-right: 1px solid #eee;
+            z-index: 1;
+        }
+
+        .profile-img-container {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 30px;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+            left: -50px; /* Adjusting for the design aesthetic */
+            background-color: #ddd;
+        }
+
+        .profile-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .sidebar-section {
+            margin-bottom: 30px;
+        }
+
+        .sidebar-title {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 8px;
+            text-align: center;
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 13px;
+        }
+
+        .contact-icon {
+            background: black;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 10px;
+            font-style: normal;
+        }
+
+        .list-items {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .list-items li::before {
+            content: "• ";
+            font-weight: bold;
+        }
+
+        /* Main Content Styling */
+        .main-content {
+            padding: 60px 40px;
+        }
+
+        .header-name {
+            font-size: 52px;
+            font-weight: 800;
+            line-height: 0.9;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .header-sub {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .section-header {
+            background-color: var(--accent-color);
+            color: white;
+            padding: 8px;
+            text-align: center;
+            font-size: 14px;
+            letter-spacing: 3px;
+            margin: 30px 0 20px 0;
+            text-transform: uppercase;
+        }
+
+        .entry {
+            margin-bottom: 20px;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .entry-subtitle {
+            font-size: 14px;
+            color: var(--text-gray);
+            margin: 2px 0;
+        }
+
+        .entry-date {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .entry-desc {
+            font-size: 13px;
+            margin-top: 3px;
+        }
+
+        /* Abstract shapes (Decor) */
+        .shape-top-left {
+            position: absolute;
+            top: -50px;
+            left: -50px;
+            width: 300px;
+            height: 300px;
+            background-color: var(--primary-black);
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .shape-bottom-left {
+            position: absolute;
+            bottom: -30px;
+            left: 20px;
+            width: 100px;
+            height: 180px;
+            background-color: #333;
+            border-radius: 50px;
+            transform: rotate(45deg);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <!-- Background Shapes -->
+        <div class="shape-top-left"></div>
+        
+        <div class="sidebar">
+            <div class="profile-img-container">
+                <!-- Replace with your actual image URL -->
+                <img src="Grad.jpeg" alt="Joaquin Alfonso">
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-title">Contact</div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span> +63-915-096-2303
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉</span> wackyalfonsoo@gmail.com
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🏠</span> Paranaque City
+                </div>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-title">Skills</div>
+                <ul class="list-items">
+                    <li>Basic Programming</li>
+                    <li>Database Management</li>
+                    <li>Good Leadership Skills</li>
+                    <li>Language Proficiency</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <div class="sidebar-title">Language</div>
+                <ul class="list-items">
+                    <li>English</li>
+                    <li>Tagalog</li>
+                </ul>
+            </div>
+            
+            <div class="shape-bottom-left"></div>
+        </div>
+
+        <div class="main-content">
+            <div class="header-name">JOAQUIN<br>ALFONSO</div>
+            <div class="header-sub">FRESHMAN BSIT STUDENT</div>
+
+            <div class="section-header">Education</div>
+            
+            <div class="entry">
+                <div class="entry-title">Tertiary Level</div>
+                <div class="entry-subtitle">Lyceum of the Philippines University - Manila</div>
+                <div class="entry-date">2023 - Present</div>
+                <div class="entry-desc">Bachelor of Science in Information Technology</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-title">Upper Secondary Level</div>
+                <div class="entry-subtitle">Manila Tytana Colleges</div>
+                <div class="entry-date">2021 - 2023</div>
+                <div class="entry-desc">General Academic Strand (GAS)<br>Overall GPA: 95 | With High Honors</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-title">Secondary Level</div>
+                <div class="entry-subtitle">Regis Grace Montessori School</div>
+                <div class="entry-date">2017 - 2021</div>
+                <div class="entry-desc">Overall GPA: 89 | Achiever</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-title">Primary</div>
+                <div class="entry-subtitle">Regis Grace Montessori School</div>
+                <div class="entry-date">2010 - 2016</div>
+                <div class="entry-desc">Overall GPA: 86</div>
+            </div>
+
+            <div class="section-header">Seminars Attended</div>
+
+            <div class="entry">
+                <div class="entry-title">Artificial Intelligence: The Life that is to Come</div>
+                <div class="entry-subtitle">TechTutor Philippines</div>
+                <div class="entry-date">October 14, 2023</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-title">Mastering Teamwork: Enhancing Collaboration through Effective Communication</div>
+                <div class="entry-subtitle">PSITE</div>
+                <div class="entry-date">September 27, 2023</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-title">Cloud Gaming</div>
+                <div class="entry-subtitle">Tech Voyage</div>
+                <div class="entry-date">April 22, 2024</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-title">Data Analytics</div>
+                <div class="entry-subtitle">Tech Voyage</div>
+                <div class="entry-date">April 23, 2024</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
